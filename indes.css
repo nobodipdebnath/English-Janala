@@ -1,0 +1,26 @@
+
+html{
+  scroll-behavior: smooth;
+}
+.poppins {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.nav {
+  box-sizing: border-box;
+  border: 1px solid rgba(198, 189, 189, 1);
+  backdrop-filter: blur(40px);
+  background: rgba(186, 222, 255, 0.26);
+}
+.logo{
+    color: rgba(24, 24, 27, 1);
+}
+footer{
+  box-sizing: border-box;
+  border-top: 3px solid rgba(255, 235, 235, 1);
+  background: rgba(255, 255, 255, 1);
+}
+.card-icon-bg{
+  background: rgba(26, 145, 255, 0.1);
+}
